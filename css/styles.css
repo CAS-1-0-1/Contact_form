@@ -1,0 +1,90 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  background-image:
+    linear-gradient(to right, rgba(213, 0, 126, 0.7), rgba(230, 56, 57, 0.7)),
+    url("../images/qarli_daglar_asaraq.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.box {
+  width: 450px;
+  height: 450px;
+  padding: 40px;
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  box-sizing: border-box;
+  box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+.h1 {
+  margin: 0;
+  padding: 0 0 20px;
+  color: #333;
+  text-align: center;
+}
+
+.box1,
+.box2,
+.box3 {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 25px;
+}
+
+label {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 5px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+input,
+textarea {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #bbb;
+}
+
+textarea {
+  resize: none;
+  height: 40px;
+}
+
+.name {
+  border-bottom: 2px solid;
+  border-image-source: linear-gradient(to right, #d5007e, #e63839);
+  border-image-slice: 1;
+}
+
+.submit-btn {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 30px;
+  background: linear-gradient(to right, #d5007e, #e63839);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
